@@ -1,0 +1,27 @@
+# Core
+numpy
+pandas
+tqdm
+
+# Medical Imaging
+pydicom
+opencv-python
+scikit-image
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Metrics / ML Utilities
+scikit-learn
+
+# Visualization (debug only)
+matplotlib
+seaborn
+
+# Experiment Tracking (optional but recommended)
+tensorboard
+
+# Configuration
+pyyaml
